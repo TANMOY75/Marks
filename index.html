@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAKAUT Marks to CGPA Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-shape bg-shape-1"></div>
+  <div class="bg-shape bg-shape-2"></div>
+
+  <main class="container">
+    <section class="hero card">
+      <p class="kicker">MAKAUT TOOLKIT</p>
+      <h1>Marks to CGPA Converter</h1>
+      <p class="subtitle">Choose stream and semester, enter CA/PCA and exam marks, and get an instant SGPA/CGPA estimate.</p>
+    </section>
+
+    <section class="card controls">
+      <div class="control-group">
+        <label for="streamSelect">Stream</label>
+        <select id="streamSelect"></select>
+      </div>
+      <div class="control-group">
+        <label for="semesterSelect">Semester</label>
+        <select id="semesterSelect"></select>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Subject-Wise Marks</h2>
+      </div>
+      <div class="table-wrap">
+        <table id="subjectTable">
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>Subject</th>
+              <th>Type</th>
+              <th>Credits</th>
+              <th>CA/PCA Marks</th>
+              <th>Exam Marks</th>
+              <th>Total</th>
+              <th>Grade Point</th>
+              <th>Credit Points</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <button id="resetBtn" type="button">Reset Marks</button>
+      </div>
+    </section>
+
+    <section class="summary-grid" id="summaryBox">
+      <article class="card stat-card">
+        <p class="stat-label">Total Credits</p>
+        <p class="stat-value" id="totalCredits">0</p>
+      </article>
+      <article class="card stat-card">
+        <p class="stat-label">Total Credit Points</p>
+        <p class="stat-value" id="totalCreditPoints">0.00</p>
+      </article>
+      <article class="card stat-card featured">
+        <p class="stat-label">Estimated SGPA/CGPA</p>
+        <p class="stat-value" id="cgpa">0.00</p>
+      </article>
+      <article class="card info-card">
+        <p class="note">Theory subjects use CA + Exam. Practical subjects use PCA + Exam.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="streams-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
